@@ -1,0 +1,39 @@
+{
+  "features": [
+    {
+      "libelle": "Tableau de bord intelligent avec statistiques",
+      "montant": 3500,
+      "obligatoire": true
+    },
+    {
+      "libelle": "Gestion complète des habitudes",
+      "montant": 2800,
+      "obligatoire": true
+    },
+    {
+      "libelle": "Suivi de progression hebdomadaire",
+      "montant": 2400,
+      "obligatoire": true
+    },
+    {
+      "libelle": "Système de streaks et motivation",
+      "montant": 2200,
+      "obligatoire": false
+    },
+    {
+      "libelle": "Visualisations et graphiques interactifs",
+      "montant": 2600,
+      "obligatoire": false
+    },
+    {
+      "libelle": "Système de catégorisation personnalisé",
+      "montant": 1800,
+      "obligatoire": false
+    },
+    {
+      "libelle": "Interface mobile responsive",
+      "montant": 1500,
+      "obligatoire": true
+    }
+  ]
+}
